@@ -1,11 +1,15 @@
 # 引き継ぎメモ（次のセッション用）
 
-最終更新: 2026-11-26
+最終更新: 2026-11-30
 
 ## 現状
 - BIRDIE HOUSE（@yakitori_birdiehouse）の運用を、代表のあたるさん自身が行う（B型の開業は2027年春）
 - 決まったこと・ヒアリング結果: `clients/birdie-house/00_answers.md`
 - 運用計画のページ: https://claude.ai/artifact/8CjdZRwYFMvTHv217TsSMk（12/4オープン・業態の訂正は未反映）
+
+## Facebookページ（11/30）
+- BIRDIE HOUSEのFacebookページに、あたるさんの個人アカウント（Ataru Mcataru Kakuyama）が管理者として入れた（招待元: inst@dy事務局／株式会社PPRのLINEグループ。ページの所有はビジネスポートフォリオ「原田采大」）。権限はフルコントロール
+- 12/1にやること: Facebookページを整える（プロフィール・カバー画像、基本情報＝住所・営業時間・電話・予約URL、旧店の情報の整理、Instagramとの連携）→ MetricoolにFacebookページを追加して、IG/TikTokと同時に予約できるようにする
 
 ## 連携
 - Metricool: 連携済み。ブランドID 6991052、Instagram＋TikTok、Asia/Tokyo。Driveの画像を使うには、そのファイルが「リンクを知っている全員」で共有されている必要がある（共有はあたるさんの許可を得てから）
