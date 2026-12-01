@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>BIRDIE HOUSE 日本酒メニュー（B5）</title>
+<style>
+@font-face { font-family: "Shippori"; src: url("file:///tmp/claude-0/fonts/ShipporiMincho-Bold.ttf.ttf"); font-weight: 700; }
+@font-face { font-family: "Shippori"; src: url("file:///tmp/claude-0/fonts/ShipporiMincho-ExtraBold.ttf.ttf"); font-weight: 800; }
+@font-face { font-family: "Playfair"; src: url("file:///tmp/claude-0/fonts/PlayfairDisplay.ttf"); font-weight: 400 900; }
+@font-face { font-family: "Cormorant"; src: url("file:///tmp/claude-0/fonts/CormorantGaramond.ttf"); font-weight: 300 700; }
+
+@page { size: 182mm 257mm; margin: 0; }
+:root { --paper: #f4ecdc; --ink: #1d1a17; --red: #a8201a; --gold: #a5803c; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 182mm; height: 257mm; }
+body { background: var(--paper); color: var(--ink); font-family: "Shippori", serif;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.sheet { width: 182mm; height: 257mm; padding: 9mm; }
+.frame { position: relative; height: 100%; border: 0.9mm solid var(--ink);
+  outline: 0.3mm solid var(--ink); outline-offset: -2.2mm;
+  padding: 9mm 8mm 6mm; display: flex; flex-direction: column; }
+.corner { position: absolute; width: 7mm; height: 7mm; border: 0.5mm solid var(--gold); }
+.c1 { top: 3.4mm; left: 3.4mm; border-right: none; border-bottom: none; }
+.c2 { top: 3.4mm; right: 3.4mm; border-left: none; border-bottom: none; }
+.c3 { bottom: 3.4mm; left: 3.4mm; border-right: none; border-top: none; }
+.c4 { bottom: 3.4mm; right: 3.4mm; border-left: none; border-top: none; }
+
+header { text-align: center; }
+.eyebrow { font-family: "Playfair", serif; font-weight: 700; letter-spacing: 0.5em; font-size: 8.5pt; color: var(--red);
+  display: flex; align-items: center; justify-content: center; gap: 4mm; }
+.eyebrow::before, .eyebrow::after { content: ""; width: 14mm; height: 0.3mm; background: var(--red); }
+.title-row { display: flex; align-items: baseline; justify-content: center; gap: 5mm; margin-top: 1.5mm; }
+h1 { font-family: "Playfair", serif; font-weight: 900; font-size: 34pt; letter-spacing: 0.04em; line-height: 1.05; }
+.jp { font-weight: 800; font-size: 20pt; letter-spacing: 0.25em; }
+.copy { font-size: 9.5pt; margin-top: 1.5mm; letter-spacing: 0.15em; }
+
+.rule { border-top: 0.3mm solid var(--ink); border-bottom: 0.3mm solid var(--ink); padding-top: 0.8mm; margin: 4mm 0 1mm; }
+
+.list { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+.item { display: grid; grid-template-columns: 1fr 33mm; gap: 4mm; align-items: center;
+  padding: 3.2mm 0; border-bottom: 0.25mm dashed rgba(29,26,23,.45); }
+.item:last-child { border-bottom: none; }
+.no { font-family: "Playfair", serif; font-weight: 800; color: var(--red); font-size: 9pt; letter-spacing: 0.1em; }
+.name-row { display: flex; align-items: baseline; gap: 2.5mm; flex-wrap: wrap; }
+.name { font-weight: 800; font-size: 17pt; letter-spacing: 0.08em; line-height: 1.2; }
+.kana { font-size: 7.5pt; letter-spacing: 0.15em; }
+.type { font-size: 8pt; font-weight: 800; color: var(--paper); background: var(--ink); padding: 0.3mm 2mm; border-radius: 0.5mm; letter-spacing: 0.1em; }
+.type.red { background: var(--red); }
+.maker { font-size: 7.5pt; color: var(--gold); font-weight: 800; letter-spacing: 0.12em; margin-top: 0.8mm; }
+.desc { font-size: 8.3pt; line-height: 1.6; margin-top: 1.2mm; }
+.meta { display: flex; align-items: center; gap: 3mm; margin-top: 1.5mm; font-size: 7.3pt; flex-wrap: wrap; }
+.spec span { border: 0.25mm solid var(--ink); padding: 0.2mm 1.6mm; border-radius: 3mm; margin-right: 1mm; }
+.scale { display: inline-flex; align-items: center; gap: 1.2mm; }
+.scale i { width: 2.2mm; height: 2.2mm; border: 0.25mm solid var(--ink); border-radius: 50%; display: inline-block; }
+.scale i.on { background: var(--red); border-color: var(--red); }
+.scale b { font-weight: 700; }
+
+/* 手書き用の値段欄 */
+.price { background: #fffdf8; border: 0.4mm solid var(--ink); box-shadow: 0.9mm 0.9mm 0 var(--red);
+  height: 19mm; padding: 1.5mm 2.5mm; display: flex; flex-direction: column; justify-content: space-between; }
+.price .lbl { font-size: 6.5pt; letter-spacing: 0.2em; }
+.price .line { display: flex; align-items: flex-end; gap: 1mm; font-family: "Playfair", serif; font-weight: 800; color: var(--red); font-size: 12pt; }
+.price .line::after { content: ""; flex: 1; border-bottom: 0.25mm solid var(--ink); margin-bottom: 1mm; }
+
+footer { margin-top: 2mm; padding-top: 2.5mm; border-top: 0.3mm solid var(--ink);
+  display: flex; align-items: center; justify-content: space-between; font-size: 7pt; letter-spacing: 0.1em; }
+footer .brand { font-family: "Playfair", serif; font-weight: 900; font-size: 11pt; letter-spacing: 0.3em; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="frame">
+    <i class="corner c1"></i><i class="corner c2"></i><i class="corner c3"></i><i class="corner c4"></i>
+
+    <header>
+      <div class="eyebrow">JAPANESE SAKE</div>
+      <div class="title-row"><h1>Sake</h1><span class="jp">日本酒</span></div>
+      <p class="copy">串に合わせて選んだ、五つの地酒。</p>
+    </header>
+
+    <div class="rule"></div>
+
+    <section class="list">
+      <article class="item">
+        <div>
+          <div class="name-row"><span class="no">01</span><span class="name">貴</span><span class="kana">たか</span><span class="type">濃醇辛口 純米</span></div>
+          <div class="maker">山口県 ・ 永山本家酒造場</div>
+          <p class="desc">山田錦を80%までしか磨かず、米本来の旨みを生かした一本。コクがありながら、後口はきりっと辛口。</p>
+          <div class="meta">
+            <span class="spec"><span>精米歩合 80%</span><span>15度</span></span>
+            <span class="scale"><b>甘</b><i></i><i></i><i></i><i class="on"></i><i></i><b>辛</b></span>
+          </div>
+        </div>
+        <div class="price"><span class="lbl">PRICE</span><span class="line">¥</span></div>
+      </article>
+
+      <article class="item">
+        <div>
+          <div class="name-row"><span class="no">02</span><span class="name">田酒</span><span class="kana">でんしゅ</span><span class="type">特別純米酒</span></div>
+          <div class="maker">青森県 ・ 西田酒造店</div>
+          <p class="desc">青森を代表する銘柄。ふくよかな米の旨みと、すっきりした後味のバランスが見事です。</p>
+          <div class="meta">
+            <span class="spec"><span>精米歩合 55%</span><span>16度</span></span>
+            <span class="scale"><b>甘</b><i></i><i></i><i class="on"></i><i></i><i></i><b>辛</b></span>
+          </div>
+        </div>
+        <div class="price"><span class="lbl">PRICE</span><span class="line">¥</span></div>
+      </article>
+
+      <article class="item">
+        <div>
+          <div class="name-row"><span class="no">03</span><span class="name">作</span><span class="kana">ざく</span><span class="type">玄乃智 純米</span></div>
+          <div class="maker">三重県 ・ 清水清三郎商店</div>
+          <p class="desc">フレッシュな香りと、キレのある酸味。米の味わいが豊かな純米酒です。冷やしてどうぞ。</p>
+          <div class="meta">
+            <span class="spec"><span>精米歩合 60%</span><span>15度</span></span>
+            <span class="scale"><b>甘</b><i></i><i></i><i class="on"></i><i></i><i></i><b>辛</b></span>
+          </div>
+        </div>
+        <div class="price"><span class="lbl">PRICE</span><span class="line">¥</span></div>
+      </article>
+
+      <article class="item">
+        <div>
+          <div class="name-row"><span class="no">04</span><span class="name">東北泉</span><span class="kana">とうほくいずみ</span><span class="type">雄町純米 辛口</span></div>
+          <div class="maker">山形県 ・ 高橋酒造店</div>
+          <p class="desc">岡山県産の雄町を使った、日本酒度＋11の辛口。雄町らしいふくらみと、鋭いキレ。塩の串と好相性。</p>
+          <div class="meta">
+            <span class="spec"><span>精米歩合 60%</span><span>15.5度</span><span>日本酒度 +11</span></span>
+            <span class="scale"><b>甘</b><i></i><i></i><i></i><i></i><i class="on"></i><b>辛</b></span>
+          </div>
+        </div>
+        <div class="price"><span class="lbl">PRICE</span><span class="line">¥</span></div>
+      </article>
+
+      <article class="item">
+        <div>
+          <div class="name-row"><span class="no">05</span><span class="name">鶯印のどぶろく</span><span class="type red">濁酒</span></div>
+          <div class="maker">福岡県 ・ 山口酒造場（庭の鶯）</div>
+          <p class="desc">アルコール6度の、やさしいにごり酒。とろりとした口当たりとお米の甘みで、日本酒がはじめての方にも。</p>
+          <div class="meta">
+            <span class="spec"><span>6度</span><span>要冷蔵</span></span>
+            <span class="scale"><b>甘</b><i class="on"></i><i></i><i></i><i></i><i></i><b>辛</b></span>
+          </div>
+        </div>
+        <div class="price"><span class="lbl">PRICE</span><span class="line">¥</span></div>
+      </article>
+    </section>
+
+    <footer>
+      <span class="brand">BIRDIE HOUSE</span>
+      <span>お酒は20歳になってから ・ 飲酒運転は法律で禁止されています</span>
+    </footer>
+  </div>
+</div>
+</body>
+</html>
