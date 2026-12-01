@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>BIRDIE HOUSE 泡POP（B5）</title>
+<style>
+@font-face { font-family: "Shippori"; src: url("file:///tmp/claude-0/fonts/ShipporiMincho-Bold.ttf.ttf"); font-weight: 700; }
+@font-face { font-family: "Shippori"; src: url("file:///tmp/claude-0/fonts/ShipporiMincho-ExtraBold.ttf.ttf"); font-weight: 800; }
+@font-face { font-family: "Playfair"; src: url("file:///tmp/claude-0/fonts/PlayfairDisplay.ttf"); font-weight: 400 900; }
+@font-face { font-family: "Cormorant"; src: url("file:///tmp/claude-0/fonts/CormorantGaramond.ttf"); font-weight: 300 700; }
+
+@page { size: 182mm 257mm; margin: 0; }
+:root {
+  --paper: #f4ecdc;
+  --ink: #1d1a17;
+  --red: #a8201a;
+  --gold: #a5803c;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 182mm; height: 257mm; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Shippori", serif;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+}
+.sheet {
+  position: relative;
+  width: 182mm; height: 257mm;
+  padding: 9mm;
+}
+.frame {
+  position: relative;
+  height: 100%;
+  border: 0.9mm solid var(--ink);
+  outline: 0.3mm solid var(--ink);
+  outline-offset: -2.2mm;
+  padding: 9mm 7mm 8mm;
+  display: flex; flex-direction: column;
+}
+/* corner ornaments */
+.corner { position: absolute; width: 7mm; height: 7mm; border: 0.5mm solid var(--gold); }
+.c1 { top: 3.4mm; left: 3.4mm; border-right: none; border-bottom: none; }
+.c2 { top: 3.4mm; right: 3.4mm; border-left: none; border-bottom: none; }
+.c3 { bottom: 3.4mm; left: 3.4mm; border-right: none; border-top: none; }
+.c4 { bottom: 3.4mm; right: 3.4mm; border-left: none; border-top: none; }
+
+header { text-align: center; }
+.eyebrow {
+  font-family: "Playfair", serif; font-weight: 700;
+  letter-spacing: 0.5em; font-size: 9pt; color: var(--red);
+  display: flex; align-items: center; justify-content: center; gap: 4mm;
+}
+.eyebrow::before, .eyebrow::after { content: ""; width: 14mm; height: 0.3mm; background: var(--red); }
+h1 {
+  font-family: "Playfair", serif; font-weight: 900;
+  font-size: 44pt; letter-spacing: 0.06em; line-height: 1.05;
+  margin-top: 2mm;
+}
+.jp-title {
+  display: inline-flex; align-items: center; gap: 3mm;
+  font-weight: 800; font-size: 15pt; letter-spacing: 0.4em;
+  margin-top: 1.5mm;
+}
+.jp-title .dot { width: 1.6mm; height: 1.6mm; background: var(--red); transform: rotate(45deg); }
+.copy { font-size: 11pt; margin-top: 3mm; letter-spacing: 0.15em; }
+
+.rule { height: 0; border-top: 0.3mm solid var(--ink); border-bottom: 0.3mm solid var(--ink); padding-top: 0.8mm; margin: 4mm 0 4mm; }
+
+.grid { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
+.item {
+  display: flex; flex-direction: column; align-items: center; text-align: center;
+  padding: 0 2.5mm;
+}
+.item + .item { border-left: 0.25mm dashed rgba(29,26,23,.45); }
+.badge {
+  font-family: "Playfair", serif; font-weight: 700; font-size: 7.5pt; letter-spacing: 0.25em;
+  color: var(--paper); background: var(--ink); padding: 0.8mm 2.5mm; border-radius: 0.5mm;
+}
+.badge.red { background: var(--red); }
+.bottle { height: 80mm; margin: 3.5mm 0 3.5mm; display: flex; align-items: flex-end; justify-content: center; }
+.bottle img { height: 100%; width: auto; filter: drop-shadow(0.8mm 1.2mm 1.2mm rgba(0,0,0,.28)); }
+.origin { font-size: 6.5pt; letter-spacing: 0.12em; white-space: nowrap; color: var(--gold); font-weight: 700; }
+.en { font-family: "Cormorant", serif; font-weight: 700; font-size: 11.5pt; line-height: 1.15; margin-top: 1.2mm; letter-spacing: 0.02em; }
+.ja { font-size: 10.5pt; font-weight: 800; line-height: 1.35; margin-top: 1mm; min-height: 2.7em; display: flex; align-items: center; }
+.desc { font-size: 7.6pt; line-height: 1.6; margin-top: 2mm; min-height: 6.4em; text-align: left; }
+.taste { display: flex; gap: 1.2mm; justify-content: center; margin-top: 2mm; }
+.taste span { font-size: 7pt; border: 0.25mm solid var(--ink); padding: 0.3mm 1.6mm; border-radius: 3mm; }
+.price {
+  margin-top: auto; padding-top: 3mm; width: 100%;
+  border-top: 0.3mm solid var(--ink);
+  font-family: "Playfair", serif; font-weight: 800; color: var(--red);
+  font-size: 22pt; letter-spacing: 0.02em; line-height: 1;
+}
+.price small { font-size: 10pt; margin-right: 0.5mm; }
+.price .unit { display: block; font-family: "Shippori", serif; font-size: 7pt; color: var(--ink); letter-spacing: 0.2em; margin-top: 1.4mm; font-weight: 700; }
+
+footer {
+  margin-top: 4mm; padding-top: 3mm; border-top: 0.3mm solid var(--ink);
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: 7.5pt; letter-spacing: 0.15em;
+}
+footer .brand { font-family: "Playfair", serif; font-weight: 900; font-size: 12pt; letter-spacing: 0.3em; }
+footer .note { opacity: .8; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="frame">
+    <i class="corner c1"></i><i class="corner c2"></i><i class="corner c3"></i><i class="corner c4"></i>
+
+    <header>
+      <div class="eyebrow">BOTTLE MENU</div>
+      <h1>Sparkling</h1>
+      <div class="jp-title"><i class="dot"></i>泡のボトル<i class="dot"></i></div>
+      <p class="copy">乾杯は、泡で。粋に、遊ぶ夜に。</p>
+    </header>
+
+    <div class="rule"></div>
+
+    <section class="grid">
+      <article class="item">
+        <span class="badge red">PREMIUM</span>
+        <div class="bottle"><img src="assets/roederer.png" alt="ルイ・ロデレール コレクション"></div>
+        <div class="origin">FRANCE · CHAMPAGNE</div>
+        <div class="en">Louis Roederer<br>Collection 247</div>
+        <div class="ja">ルイ・ロデレール<br>コレクション</div>
+        <p class="desc">1776年創業の名門メゾン。きめ細かな泡と、熟した果実・ブリオッシュのような豊かなコク。特別な夜の一本に。</p>
+        <div class="taste"><span>辛口</span><span>白</span><span>コク</span></div>
+        <div class="price"><small>¥</small>20,000</div>
+      </article>
+
+      <article class="item">
+        <span class="badge">CLASSIC</span>
+        <div class="bottle"><img src="assets/laurent-perrier.png" alt="ローラン・ペリエ ラ・キュヴェ"></div>
+        <div class="origin">FRANCE · CHAMPAGNE</div>
+        <div class="en">Laurent-Perrier<br>La Cuvée Brut</div>
+        <div class="ja">ローラン・ペリエ<br>ラ・キュヴェ</div>
+        <p class="desc">英国王室御用達のメゾン。柑橘や白い花の香り、すっと伸びる爽やかな泡。塩の串との相性も抜群です。</p>
+        <div class="taste"><span>辛口</span><span>白</span><span>爽やか</span></div>
+        <div class="price"><small>¥</small>15,000</div>
+      </article>
+
+      <article class="item">
+        <span class="badge">SWEET</span>
+        <div class="bottle"><img src="assets/santero.png" alt="サンテロ デッリ・アンジェリ ロッソ"></div>
+        <div class="origin">ITALY · SPUMANTE</div>
+        <div class="en">Santero<br>Degli Angeli Rosso</div>
+        <div class="ja">サンテロ<br>天使のロッソ</div>
+        <p class="desc">天使のラベルが目印の、甘口の赤い泡。ベリーのような香りとやさしい甘さで、乾杯やお祝いにぴったり。</p>
+        <div class="taste"><span>甘口</span><span>赤</span><span>華やか</span></div>
+        <div class="price"><small>¥</small>10,000</div>
+      </article>
+    </section>
+
+    <footer>
+      <span class="brand">BIRDIE HOUSE</span>
+      <span class="note">スタッフにお気軽にお声がけください</span>
+    </footer>
+  </div>
+</div>
+</body>
+</html>
