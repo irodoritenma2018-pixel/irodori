@@ -65,6 +65,10 @@ h1 {
 .jp-title .dot { width: 1.6mm; height: 1.6mm; background: var(--red); transform: rotate(45deg); }
 .copy { font-size: 11pt; margin-top: 3mm; letter-spacing: 0.15em; }
 
+.size { display: inline-flex; align-items: center; gap: 3mm; margin-top: 3mm; border: 0.4mm solid var(--red); padding: 1mm 4mm 1mm 1mm; border-radius: 6mm; }
+.size .ml { background: var(--red); color: var(--paper); font-family: "Playfair", serif; font-weight: 800; font-size: 13pt; padding: 0.6mm 3.5mm; border-radius: 5mm; line-height: 1.2; }
+.size .ml small { font-size: 8pt; margin-left: 0.4mm; }
+.size .size-txt { font-weight: 800; font-size: 11.5pt; letter-spacing: 0.25em; color: var(--red); }
 .rule { height: 0; border-top: 0.3mm solid var(--ink); border-bottom: 0.3mm solid var(--ink); padding-top: 0.8mm; margin: 4mm 0 4mm; }
 
 .grid { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
@@ -78,7 +82,7 @@ h1 {
   color: var(--paper); background: var(--ink); padding: 0.8mm 2.5mm; border-radius: 0.5mm;
 }
 .badge.red { background: var(--red); }
-.bottle { height: 80mm; margin: 3.5mm 0 3.5mm; display: flex; align-items: flex-end; justify-content: center; }
+.bottle { height: 74mm; margin: 3.5mm 0 3.5mm; display: flex; align-items: flex-end; justify-content: center; }
 .bottle img { height: 100%; width: auto; filter: drop-shadow(0.8mm 1.2mm 1.2mm rgba(0,0,0,.28)); }
 .origin { font-size: 6.5pt; letter-spacing: 0.12em; white-space: nowrap; color: var(--gold); font-weight: 700; }
 .en { font-family: "Cormorant", serif; font-weight: 700; font-size: 11.5pt; line-height: 1.15; margin-top: 1.2mm; letter-spacing: 0.02em; }
@@ -114,6 +118,7 @@ footer .note { opacity: .8; }
       <h1>Sparkling</h1>
       <div class="jp-title"><i class="dot"></i>泡のボトル<i class="dot"></i></div>
       <p class="copy">乾杯は、泡で。粋に、遊ぶ夜に。</p>
+      <div class="size"><span class="ml">375<small>ml</small></span><span class="size-txt">ちょうどいいサイズ</span></div>
     </header>
 
     <div class="rule"></div>
