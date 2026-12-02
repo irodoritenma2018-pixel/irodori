@@ -6,7 +6,7 @@ VF="scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,c
 i=0
 while read c s d ov; do [ -z "$c" ] && continue; i=$((i+1)); n=$(printf %02d $i)
  if [ "$ov" = "-" ]; then OVP=$S/blank.png; else OVP=$OV/$ov.png; fi
- ffmpeg -nostdin -v error -y -ss $s -t $d -i $R/IMG_$c.mov -i $OVP -f lavfi -t $d -i anullsrc=r=44100:cl=stereo -filter_complex "[0:v]$VF[v];[v][1:v]overlay=0:0,format=yuv420p[o]" -map "[o]" -map 2:a -t $d -c:v libx264 -preset veryfast -crf 19 -c:a aac -b:a 128k $O/$n.mp4
+ ffmpeg -nostdin -v error -y -ss $s -t $d -i $R/IMG_$c.mov -i $OVP -f lavfi -t $d -i anullsrc=r=44100:cl=stereo -filter_complex "[0:v]$VF[v];[v][1:v]overlay=0:0,format=yuv420p[o];[0:a]aresample=44100,aformat=channel_layouts=stereo,afade=t=in:d=0.08,afade=t=out:st=$(python3 -c "print(max(0,$d-0.12))"):d=0.12[ka]" -map "[o]" $( [ "$KEEPA" = "1" ] && echo '-map [ka]' || echo '-map 2:a' ) -t $d -c:v libx264 -preset veryfast -crf 19 -c:a aac -b:a 128k $O/$n.mp4
  echo "file '$O/$n.mp4'" >> $O/list.txt
 done
 ffmpeg -nostdin -v error -y -loop 1 -t 2.5 -i $OV/end.png -f lavfi -t 2.5 -i anullsrc=r=44100:cl=stereo -vf "scale=1080:1920,fps=30,format=yuv420p" -c:v libx264 -preset veryfast -crf 19 -c:a aac -b:a 128k -shortest $O/99.mp4
