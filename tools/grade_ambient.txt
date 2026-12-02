@@ -1,0 +1,1 @@
+scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,curves=master='0/0 0.08/0.07 0.35/0.42 0.7/0.82 1/1',eq=saturation=1.28:contrast=1.04,colorbalance=rs=0.04:bs=-0.05:rm=0.05:gm=0.01:bm=-0.05:rh=0.03:bh=-0.03,vignette=PI/5.5,unsharp=5:5:0.6
