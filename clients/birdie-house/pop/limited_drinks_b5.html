@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>BIRDIE HOUSE 売り切れごめん 限定ドリンク（B5）</title>
+<style>
+@font-face { font-family: "Shippori"; src: url("file:///tmp/claude-0/fonts/ShipporiMincho-Bold.ttf.ttf"); font-weight: 700; }
+@font-face { font-family: "Shippori"; src: url("file:///tmp/claude-0/fonts/ShipporiMincho-ExtraBold.ttf.ttf"); font-weight: 800; }
+@font-face { font-family: "Playfair"; src: url("file:///tmp/claude-0/fonts/PlayfairDisplay.ttf"); font-weight: 400 900; }
+
+@page { size: 182mm 257mm; margin: 0; }
+:root { --paper: #f4ecdc; --ink: #1d1a17; --red: #a8201a; --gold: #a5803c; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 182mm; height: 257mm; }
+body { background: var(--paper); color: var(--ink); font-family: "Shippori", serif;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.sheet { width: 182mm; height: 257mm; padding: 9mm; }
+.frame { position: relative; height: 100%; border: 0.9mm solid var(--ink);
+  outline: 0.3mm solid var(--ink); outline-offset: -2.2mm;
+  padding: 8mm 8mm 5mm; display: flex; flex-direction: column; }
+.corner { position: absolute; width: 7mm; height: 7mm; border: 0.5mm solid var(--gold); }
+.c1 { top: 3.4mm; left: 3.4mm; border-right: none; border-bottom: none; }
+.c2 { top: 3.4mm; right: 3.4mm; border-left: none; border-bottom: none; }
+.c3 { bottom: 3.4mm; left: 3.4mm; border-right: none; border-top: none; }
+.c4 { bottom: 3.4mm; right: 3.4mm; border-left: none; border-top: none; }
+
+header { text-align: center; position: relative; }
+.eyebrow { font-family: "Playfair", serif; font-weight: 700; letter-spacing: 0.5em; font-size: 8.5pt; color: var(--red);
+  display: flex; align-items: center; justify-content: center; gap: 4mm; }
+.eyebrow::before, .eyebrow::after { content: ""; width: 14mm; height: 0.3mm; background: var(--red); }
+h1 { font-weight: 800; font-size: 30pt; letter-spacing: 0.2em; line-height: 1.2; margin-top: 1.5mm; padding-left: 0.2em; }
+h1 em { font-style: normal; color: var(--red); }
+.sub { font-size: 9pt; letter-spacing: 0.15em; margin-top: 1mm; }
+.stamp { position: absolute; right: 2mm; top: 4mm; width: 21mm; height: 21mm; border: 0.6mm solid var(--red); border-radius: 50%;
+  color: var(--red); display: flex; flex-direction: column; align-items: center; justify-content: center; transform: rotate(-12deg);
+  font-weight: 800; line-height: 1.15; }
+.stamp b { font-size: 10pt; letter-spacing: 0.1em; }
+.stamp small { font-family: "Playfair", serif; font-size: 5.5pt; letter-spacing: 0.15em; }
+.stamp.left { left: 2mm; right: auto; transform: rotate(10deg); }
+
+.rule { border-top: 0.3mm solid var(--ink); border-bottom: 0.3mm solid var(--ink); padding-top: 0.8mm; margin: 3mm 0 0; }
+
+.sec { margin-top: 3.2mm; }
+.sec-h { display: flex; align-items: baseline; gap: 3mm; border-bottom: 0.4mm solid var(--ink); padding-bottom: 1mm; }
+.sec-h .en { font-family: "Playfair", serif; font-weight: 800; font-size: 11pt; letter-spacing: 0.12em; color: var(--red); }
+.sec-h .ja { font-weight: 800; font-size: 10.5pt; letter-spacing: 0.2em; }
+.sec-h .note { margin-left: auto; font-size: 7pt; letter-spacing: 0.05em; }
+
+.row { display: grid; grid-template-columns: 1fr 27mm 9mm; gap: 2.5mm; align-items: center;
+  padding: 1.6mm 0; border-bottom: 0.25mm dashed rgba(29,26,23,.4); }
+.row:last-child { border-bottom: none; }
+.nm { display: flex; align-items: baseline; gap: 2mm; flex-wrap: wrap; }
+.nm .n { font-weight: 800; font-size: 13pt; letter-spacing: 0.06em; }
+.nm .k { font-size: 6.5pt; letter-spacing: 0.1em; }
+.nm .t { font-size: 6.8pt; font-weight: 800; color: var(--paper); background: var(--ink); padding: 0.2mm 1.5mm; border-radius: 0.5mm; letter-spacing: 0.08em; }
+.nm .t.red { background: var(--red); }
+.nm .t.gold { background: var(--gold); }
+.d { font-size: 7.3pt; line-height: 1.45; margin-top: 0.4mm; }
+.d .o { color: var(--gold); font-weight: 800; margin-right: 1.5mm; }
+
+.price { background: #fffdf8; border: 0.35mm solid var(--ink); height: 9.5mm; padding: 0 2mm;
+  display: flex; align-items: flex-end; gap: 1mm; font-family: "Playfair", serif; font-weight: 800; color: var(--red); font-size: 10.5pt; padding-bottom: 1.2mm; }
+.price::after { content: ""; flex: 1; border-bottom: 0.25mm solid var(--ink); margin-bottom: 0.8mm; }
+.sold { width: 9mm; height: 9mm; border: 0.3mm dashed var(--red); border-radius: 50%; color: var(--red);
+  font-size: 5.8pt; font-weight: 800; display: flex; align-items: center; justify-content: center; letter-spacing: 0.05em; opacity: .75; }
+
+.howto { margin-top: 2mm; font-size: 7.3pt; text-align: center; letter-spacing: 0.08em; }
+.howto span { border: 0.25mm solid var(--ink); padding: 0.2mm 1.8mm; border-radius: 3mm; margin: 0 0.6mm; }
+
+footer { margin-top: auto; padding-top: 2.2mm; border-top: 0.3mm solid var(--ink);
+  display: flex; align-items: center; justify-content: space-between; font-size: 6.8pt; letter-spacing: 0.08em; }
+footer .brand { font-family: "Playfair", serif; font-weight: 900; font-size: 11pt; letter-spacing: 0.3em; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="frame">
+    <i class="corner c1"></i><i class="corner c2"></i><i class="corner c3"></i><i class="corner c4"></i>
+
+    <header>
+      <div class="stamp left"><b>数量</b><b>限定</b><small>LIMITED</small></div>
+      <div class="stamp"><b>なくなり</b><b>次第</b><small>SOLD OUT</small></div>
+      <div class="eyebrow">LIMITED DRINKS</div>
+      <h1><em>売り切れ</em>ごめん</h1>
+      <p class="sub">いずれも残りわずか。なくなり次第、終了です。</p>
+    </header>
+
+    <div class="rule"></div>
+
+    <section class="sec">
+      <div class="sec-h"><span class="en">PREMIUM</span><span class="ja">プレミアム焼酎</span><span class="note">ロック ・ 水割り ・ お湯割り</span></div>
+      <div class="row">
+        <div><div class="nm"><span class="n">魔王</span><span class="k">まおう</span><span class="t">芋</span></div>
+          <p class="d"><span class="o">鹿児島 ・ 白玉醸造</span>「幻の焼酎」とも呼ばれる芋焼酎の代表格。華やかでまろやか。</p></div>
+        <div class="price">¥</div><div class="sold">完売</div>
+      </div>
+      <div class="row">
+        <div><div class="nm"><span class="n">佐藤</span><span class="k">さとう</span><span class="t">芋</span></div>
+          <p class="d"><span class="o">鹿児島 ・ 佐藤酒造</span>芋の香りとやわらかな甘み。飲み飽きしない、人気の一本。</p></div>
+        <div class="price">¥</div><div class="sold">完売</div>
+      </div>
+      <div class="row">
+        <div><div class="nm"><span class="n">佐藤 黒</span><span class="k">さとう くろ</span><span class="t">芋 ・ 黒麹</span></div>
+          <p class="d"><span class="o">鹿児島 ・ 佐藤酒造</span>黒麹仕込み。しっかりしたコクと、キレのある後口。</p></div>
+        <div class="price">¥</div><div class="sold">完売</div>
+      </div>
+      <div class="row">
+        <div><div class="nm"><span class="n">兼八</span><span class="k">かねはち</span><span class="t gold">麦</span></div>
+          <p class="d"><span class="o">大分 ・ 四ツ谷酒造</span>はったい粉のような香ばしさ。麦焼酎の常識を変えた一本。</p></div>
+        <div class="price">¥</div><div class="sold">完売</div>
+      </div>
+      <div class="row">
+        <div><div class="nm"><span class="n">六代目百合</span><span class="k">ろくだいめゆり</span><span class="t">芋</span></div>
+          <p class="d"><span class="o">鹿児島・甑島 ・ 塩田酒造</span>島で造られる芋焼酎。芋の甘みと、深いコク。</p></div>
+        <div class="price">¥</div><div class="sold">完売</div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-h"><span class="en">SHOCHU</span><span class="ja">焼酎</span><span class="note">ソーダ割りもどうぞ</span></div>
+      <div class="row">
+        <div><div class="nm"><span class="n">黒霧島</span><span class="k">くろきりしま</span><span class="t">芋</span></div>
+          <p class="d"><span class="o">宮崎 ・ 霧島酒造</span>とろっとした甘みと、キリッとした後口。定番の芋焼酎。</p></div>
+        <div class="price">¥</div><div class="sold">完売</div>
+      </div>
+      <div class="row">
+        <div><div class="nm"><span class="n">DAIYAME</span><span class="k">だいやめ</span><span class="t">芋</span></div>
+          <p class="d"><span class="o">鹿児島 ・ 濱田酒造</span>ライチのような華やかな香り。ソーダ割りがおすすめ。</p></div>
+        <div class="price">¥</div><div class="sold">完売</div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-h"><span class="en">RETRO SOUR</span><span class="ja">昭和レトロサワー</span><span class="note">懐かしの瓶ジュースで割りました</span></div>
+      <div class="row">
+        <div><div class="nm"><span class="n">ゆずサイダー</span><span class="t red">ゆず × 三ツ矢サイダー</span></div>
+          <p class="d"><span class="o">美丈夫ゆず（高知）</span>さわやかなゆずと、しゅわっと甘いサイダー。</p></div>
+        <div class="price">¥</div><div class="sold">完売</div>
+      </div>
+      <div class="row">
+        <div><div class="nm"><span class="n">ゆずカルピス</span><span class="t red">ゆず × カルピス</span></div>
+          <p class="d"><span class="o">美丈夫ゆず（高知）</span>甘ずっぱい、やさしい味わい。</p></div>
+        <div class="price">¥</div><div class="sold">完売</div>
+      </div>
+      <div class="row">
+        <div><div class="nm"><span class="n">ももオレンジ</span><span class="t red">もも × バヤリース</span></div>
+          <p class="d"><span class="o">梅乃宿 もも酒（奈良）</span>とろける桃と、昔ながらのオレンジジュース。</p></div>
+        <div class="price">¥</div><div class="sold">完売</div>
+      </div>
+      <div class="row">
+        <div><div class="nm"><span class="n">ももカルピス</span><span class="t red">もも × カルピス</span></div>
+          <p class="d"><span class="o">梅乃宿 もも酒（奈良）</span>デザートのような、ほんのり甘い一杯。</p></div>
+        <div class="price">¥</div><div class="sold">完売</div>
+      </div>
+    </section>
+
+    <footer>
+      <span class="brand">BIRDIE HOUSE</span>
+      <span>お酒は20歳になってから ・ 飲酒運転は法律で禁止されています</span>
+    </footer>
+  </div>
+</div>
+</body>
+</html>
