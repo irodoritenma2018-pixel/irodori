@@ -129,3 +129,4 @@
 - 12/2 reel17_new_hajimete をナレーション版で作り直し（12/4当日用・固定）。音声は reel05_narration_film の音（ナレーション）をそのまま、テロップは新フォーマット（tools/hk_narr.json）。約21秒
 - 12/2 reel18_new_kushi（12/3 串全部の新版、16秒、曲なし→アプリで曲付け）。tools/kushi2.js。インスタ・TikTokともあたるさんがアプリで曲付けして予約/下書きを入れ替え
 - 12/2 フィード表紙も明るく（tools/cover4.js：写真に brightness1.12/saturate1.3、上下の影を弱め）。05〜10を _v2 で作り直してDriveに入れた。あたるさんがインスタの予約画像を差し替え
+- 12/2 Facebookページ整備: ビジネスに切替、名前を「焼鳥 BIRDIE HOUSE｜大阪 天六」に変更申請（審査待ち。Messenger名・IGの場所は承認後に自動で変わる）、ロゴ・カバー（外観 fb_cover.jpg）・住所・インスタのリンク設定済み。インスタ→Facebookの自動シェア（投稿・リール）をオン。残り: 自己紹介の差し替え（保存されていない可能性）、営業時間、アクションボタン「予約する」にTableCheck、ウェブサイトにTikTok URL
