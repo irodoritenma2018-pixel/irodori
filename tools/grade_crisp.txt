@@ -1,0 +1,1 @@
+curves=master='0/0 0.12/0.08 0.45/0.50 0.8/0.88 1/1',eq=contrast=1.10:saturation=1.18:gamma=1.03,colorbalance=rs=0.02:bs=-0.03,unsharp=7:7:1.0:5:5:0.0
