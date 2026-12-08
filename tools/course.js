@@ -16,7 +16,7 @@ const css=`@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wg
 const grid=`<div class="grid">${K.items.slice(0,12).map(k=>`<div style="background-image:url(${img(k[0])})"></div>`).join('')}</div><div class="dim"></div>`;
 const pages={};
 pages.a=grid+`<div class="h">お任せ<b>4,400円</b>で<br>ここまで出てくる<small>焼鳥・箸休め・〆・デザート</small></div>`;
-K.items.forEach((k,i)=>{pages['p'+String(i+1).padStart(2,'0')]=`<div class="ph" style="background-image:url(${img(k[0])})"></div><div class="g"></div><div class="tag">${k[2]||'お任せの一本'}</div><div class="h"><b>${k[1]}</b></div>`;});
+K.items.forEach((k,i)=>{pages['p'+String(i+1).padStart(2,'0')]=`<div class="ph" style="background-image:url(${img(k[0])})"></div><div class="g"></div><div class="tag">${k[2]||'お任せの一本'}</div><div class="h"><b>${k[1]}</b>${k[3]?`<small>${k[3]}</small>`:''}</div>`;});
 pages.q=grid+`<div class="h">あなたは何本で<br>「<b>ストップ</b>」？<small>焼鳥は75分間・最大16本</small></div>`;
 pages.end=`<div style="position:absolute;inset:0;background:#efe0c4"></div><img src="${LOGO}" style="position:absolute;top:150px;left:240px;width:600px;height:600px">
 <div style="position:absolute;top:790px;left:60px;right:60px;text-align:center;font:900 70px/1.3 'Noto Sans JP';color:#c8202a">お任せで、一本ずつ<br>「ストップ」と言うまで</div>
