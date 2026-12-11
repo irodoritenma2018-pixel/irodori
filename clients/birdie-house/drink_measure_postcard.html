@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>BIRDIE HOUSE ドリンク計量表</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Zen+Old+Mincho:wght@700;900&display=swap" rel="stylesheet">
+<style>
+  @page { size: 100mm 148mm; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 100mm; height: 148mm; }
+  body { font-family: "Noto Sans JP", "IPAGothic", sans-serif; color: #2a1d17; background: #faf5ea;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 100mm; height: 148mm; padding: 4mm; }
+  .frame { border: 1.2pt solid #2a1d17; outline: 0.5pt solid #b8902f; outline-offset: -2.5pt; height: 100%;
+    padding: 4mm 4.5mm; display: flex; flex-direction: column; }
+  header { text-align: center; margin-bottom: 3mm; }
+  .en { font-family: "Zen Old Mincho", serif; font-weight: 900; color: #b5121b; font-size: 16pt; letter-spacing: 1pt; line-height: 1.1; }
+  .ja { font-weight: 700; font-size: 7pt; margin-top: 0.8mm; }
+  table { width: 100%; border-collapse: collapse; }
+  th { background: #2a1d17; color: #faf5ea; font-size: 6.5pt; font-weight: 700; padding: 1.2mm 2mm; text-align: left; }
+  th.c { text-align: center; }
+  td { border-bottom: 0.5pt solid #d9cbb3; padding: 2.6mm 2mm; vertical-align: middle; }
+  td.n { font-size: 8.5pt; font-weight: 900; line-height: 1.3; }
+  td.n small { display: block; font-size: 5.5pt; font-weight: 400; color: #6b5a4e; }
+  td.ml { text-align: center; font-size: 15pt; font-weight: 900; color: #b5121b; white-space: nowrap; }
+  td.ml span { font-size: 8pt; }
+  td.k { text-align: center; font-size: 11pt; font-weight: 900; white-space: nowrap; }
+  td.k span { font-size: 6.5pt; }
+  td.k.x { color: #b0a294; font-size: 7.5pt; font-weight: 400; }
+  footer { margin-top: auto; text-align: center; font-family: "Zen Old Mincho", serif; color: #b5121b; font-weight: 900; font-size: 7pt; letter-spacing: 2pt; }
+</style>
+</head>
+<body>
+<div class="page"><div class="frame">
+<header>
+  <div class="en">MEASURE</div>
+  <div class="ja">ドリンク計量表（メジャーで計る）</div>
+</header>
+<table>
+  <thead><tr><th>ドリンク</th><th class="c" style="width:30%">計る量</th><th class="c" style="width:25%">濃いめ<br><span style="font-size:5.5pt">全て＋200円</span></th></tr></thead>
+  <tbody>
+    <tr><td class="n">知多・山崎<small>ハイボール</small></td><td class="ml">30<span>ml</span></td><td class="k">45<span>ml</span></td></tr>
+    <tr><td class="n">ジン<small>鳴／鍛高譚のジン</small></td><td class="ml">30<span>ml</span></td><td class="k">45<span>ml</span></td></tr>
+    <tr><td class="n">焼酎<small>mugy／emo／glow EP08／踊る一日</small></td><td class="ml">60<span>ml</span></td><td class="k">90<span>ml</span></td></tr>
+    <tr><td class="n">お茶割り<small>二階堂</small></td><td class="ml">60<span>ml</span></td><td class="k">90<span>ml</span></td></tr>
+    <tr><td class="n">あらごし梅酒</td><td class="ml">60<span>ml</span></td><td class="k x">なし</td></tr>
+    <tr><td class="n">鬼おろし</td><td class="ml">45<span>ml</span></td><td class="k x">なし</td></tr>
+    <tr><td class="n">幸せ果実<small>シロップ・ノンアルも同じ</small></td><td class="ml">60<span>ml</span></td><td class="k x">なし</td></tr>
+  </tbody>
+</table>
+<footer>粋に、遊ぶ。</footer>
+</div></div>
+</body>
+</html>
