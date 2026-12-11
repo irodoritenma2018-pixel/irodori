@@ -2,109 +2,52 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<title>BIRDIE HOUSE ドリンクレシピ</title>
+<title>BIRDIE HOUSE ドリンク計量表</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Zen+Old+Mincho:wght@700;900&display=swap" rel="stylesheet">
 <style>
   @page { size: A4; margin: 0; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html, body { width: 210mm; height: 297mm; }
-  body {
-    font-family: "Noto Sans JP", "IPAGothic", sans-serif;
-    color: #2a1d17; background: #faf5ea; font-size: 8.3pt; line-height: 1.35;
-    -webkit-print-color-adjust: exact; print-color-adjust: exact;
-  }
-  .page { width: 210mm; height: 297mm; padding: 8mm 9mm; position: relative; }
-  .frame { border: 1.6pt solid #2a1d17; outline: 0.6pt solid #b8902f; outline-offset: -3.2pt; height: 100%; padding: 5mm 6mm; display: flex; flex-direction: column; gap: 2.4mm; }
-  header { text-align: center; }
-  header .en { font-family: "Zen Old Mincho", serif; font-weight: 900; color: #b5121b; font-size: 22pt; letter-spacing: 1.5pt; line-height: 1.1; }
-  header .ja { font-weight: 700; font-size: 10pt; margin-top: 1mm; }
-  header .ja span { font-weight: 400; font-size: 8pt; color: #6b5a4e; margin-left: 2mm; }
-  .rules { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5mm; }
-  .rule { background: #b5121b; color: #fff; border-radius: 1.5mm; padding: 1.6mm 2mm; font-size: 8.4pt; line-height: 1.35; }
-  .rule b { display: block; font-size: 9.6pt; font-weight: 900; }
-  h2 { font-family: "Zen Old Mincho", serif; font-weight: 900; color: #b5121b; font-size: 11pt; border-bottom: 1pt solid #b8902f; padding-bottom: 0.6mm; margin-bottom: 1.2mm; }
+  body { font-family: "Noto Sans JP", "IPAGothic", sans-serif; color: #2a1d17; background: #faf5ea;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 210mm; height: 297mm; padding: 10mm; }
+  .frame { border: 2pt solid #2a1d17; outline: 0.8pt solid #b8902f; outline-offset: -4pt; height: 100%;
+    padding: 10mm 12mm; display: flex; flex-direction: column; }
+  header { text-align: center; margin-bottom: 8mm; }
+  .en { font-family: "Zen Old Mincho", serif; font-weight: 900; color: #b5121b; font-size: 30pt; letter-spacing: 2pt; line-height: 1.1; }
+  .ja { font-weight: 700; font-size: 13pt; margin-top: 2mm; }
   table { width: 100%; border-collapse: collapse; }
-  th { background: #2a1d17; color: #faf5ea; font-weight: 700; font-size: 8pt; padding: 1mm 1.5mm; text-align: left; }
-  td { padding: 0.7mm 1.5mm; border-bottom: 0.5pt solid #d9cbb3; vertical-align: top; }
-  tr.cat td { background: #efe3cc; font-weight: 900; color: #7a1a12; font-size: 8pt; padding: 0.6mm 1.5mm; }
-  td.n { white-space: nowrap; font-weight: 700; }
-  td.ml { white-space: nowrap; font-weight: 900; font-size: 9.6pt; color: #b5121b; }
-  td.k { white-space: nowrap; }
-  .x { color: #9a8a7c; }
-  .sub { color: #6b5a4e; font-size: 7.6pt; font-weight: 400; }
-  .bottom { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
-  ol, ul { padding-left: 4.5mm; }
-  li { margin-bottom: 0.5mm; }
-  .warn li::marker { color: #b5121b; }
-  footer { margin-top: auto; text-align: center; font-family: "Zen Old Mincho", serif; color: #b5121b; font-weight: 900; font-size: 10pt; letter-spacing: 3pt; }
+  th { background: #2a1d17; color: #faf5ea; font-size: 12pt; font-weight: 700; padding: 2.5mm 4mm; text-align: left; }
+  th.c { text-align: center; }
+  td { border-bottom: 0.8pt solid #d9cbb3; padding: 4.2mm 4mm; vertical-align: middle; }
+  td.n { font-size: 15pt; font-weight: 900; line-height: 1.3; }
+  td.n small { display: block; font-size: 10pt; font-weight: 400; color: #6b5a4e; }
+  td.ml { text-align: center; font-size: 28pt; font-weight: 900; color: #b5121b; white-space: nowrap; }
+  td.ml span { font-size: 15pt; }
+  td.k { text-align: center; font-size: 20pt; font-weight: 900; white-space: nowrap; }
+  td.k span { font-size: 12pt; }
+  td.k.x { color: #b0a294; font-size: 14pt; font-weight: 400; }
+  footer { margin-top: auto; text-align: center; font-family: "Zen Old Mincho", serif; color: #b5121b; font-weight: 900; font-size: 13pt; letter-spacing: 4pt; }
 </style>
 </head>
 <body>
 <div class="page"><div class="frame">
-
 <header>
-  <div class="en">DRINK RECIPE</div>
-  <div class="ja">BIRDIE HOUSE ドリンクレシピ（スタッフ用）<span>2026年12月11日版</span></div>
+  <div class="en">MEASURE</div>
+  <div class="ja">ドリンク計量表（メジャーで計る）</div>
 </header>
-
-<div class="rules">
-  <div class="rule"><b>グラス</b>SAPPORO COCKTAILのグラスに氷を縁までいっぱい</div>
-  <div class="rule"><b>お酒は必ず計る</b>メジャーで計る。目分量はしない（30mlの2杯で60ml）</div>
-  <div class="rule"><b>割り材は縁の1cm下まで</b>ソーダは氷に当てずに静かに注ぐ。混ぜるのは縦に1回</div>
-</div>
-
-<section>
-<h2>レシピ一覧</h2>
 <table>
-  <thead><tr><th style="width:27%">ドリンク</th><th style="width:15%">お酒</th><th>割り方・作り方</th><th style="width:19%">濃いめ（＋200円）</th></tr></thead>
+  <thead><tr><th>ドリンク</th><th class="c" style="width:30%">計る量</th><th class="c" style="width:25%">濃いめ</th></tr></thead>
   <tbody>
-    <tr class="cat"><td colspan="4">ビール・ハイボール</td></tr>
-    <tr><td class="n">サッポロ黒ラベル（生）</td><td class="ml">サーバー</td><td>サーバーで注ぐ</td><td class="k x">なし</td></tr>
-    <tr><td class="n">ノンアルコールビール</td><td class="ml">—</td><td>冷えたものを空のグラスと一緒に出す</td><td class="k x">なし</td></tr>
-    <tr><td class="n">角ハイボール</td><td class="ml">サーバー</td><td>サーバーで縁の1cm下まで</td><td class="k">先に角15ml＋サーバー</td></tr>
-    <tr><td class="n">知多・山崎ハイボール</td><td class="ml">30ml</td><td>ソーダを縁の1cm下まで（作り方は下）<br><span class="sub">ボトルが高いので、注ぐ前に必ずラベルを見る</span></td><td class="k">45ml</td></tr>
-    <tr class="cat"><td colspan="4">ジン・焼酎・お茶割り</td></tr>
-    <tr><td class="n">ジン（鳴／鍛高譚のジン）</td><td class="ml">30ml</td><td>ソーダを縁の1cm下まで</td><td class="k">45ml</td></tr>
-    <tr><td class="n">焼酎（mugy／emo／<br>glow EP08／踊る一日）</td><td class="ml">60ml</td><td><b>ロック</b>: ロックグラスに大きい氷→焼酎→10回混ぜる<br><b>水割り・ソーダ割り</b>: 水かソーダを縁の1cm下まで<br><b>お湯割り</b>: 耐熱の器にお湯約140mlを先に入れてから焼酎<span class="sub">（SAPPORO COCKTAILのグラスは熱で割れるので使わない）</span></td><td class="k">90ml</td></tr>
-    <tr><td class="n">お茶割り（ウーロン／<br>緑茶／ほうじ茶）</td><td class="ml">二階堂<br>60ml</td><td>お茶を縁の1cm下まで→3〜4回しっかり混ぜる</td><td class="k">90ml</td></tr>
-    <tr class="cat"><td colspan="4">チューハイ・梅酒</td></tr>
-    <tr><td class="n">鬼おろし（レモン／ライム／<br>ピンクグレープフルーツ）</td><td class="ml">45ml</td><td>瓶を上下に返して混ぜる→炭酸を縁の1cm下まで→底から1〜2回持ち上げる</td><td class="k x">なし</td></tr>
-    <tr><td class="n">幸せ果実チューハイ（いちご／<br>みかん／もも／ゆず）</td><td class="ml">シロップ<br>60ml</td><td>瓶をよく振る→チューハイサーバーで縁の1cm下まで→底から1〜2回持ち上げる</td><td class="k x">なし</td></tr>
-    <tr><td class="n">あらごし梅酒</td><td class="ml">60ml</td><td>瓶を上下に返して混ぜる。割り方は焼酎と同じ（ロック／水／ソーダ／お湯）</td><td class="k x">なし</td></tr>
-    <tr class="cat"><td colspan="4">ソフトドリンク</td></tr>
-    <tr><td class="n">幸せ果実ノンアル</td><td class="ml">シロップ<br>60ml</td><td>瓶をよく振る→<b>水かソーダかを聞く</b>→縁の1cm下まで。<b>焼酎・サーバーは使わない</b></td><td class="k x">—</td></tr>
-    <tr><td class="n">緑茶・ほうじ茶・ウーロン茶</td><td class="ml">—</td><td>氷いっぱいのグラスに縁の1cm下まで</td><td class="k x">—</td></tr>
-    <tr><td class="n">瓶コーラ</td><td class="ml">—</td><td>栓を開けて、氷入りのグラスと一緒に出す</td><td class="k x">—</td></tr>
-    <tr class="cat"><td colspan="4">日本酒・ワイン</td></tr>
-    <tr><td class="n">日本酒／ワイン／ロゼ</td><td class="ml">—</td><td>日本酒は銘柄と温度を聞く。白ワインとロゼは冷やしておく。ボトルは席でラベルを見せてから開ける。開けた瓶には日付を書く</td><td class="k x">なし</td></tr>
+    <tr><td class="n">知多・山崎<small>ハイボール</small></td><td class="ml">30<span>ml</span></td><td class="k">45<span>ml</span></td></tr>
+    <tr><td class="n">ジン<small>鳴／鍛高譚のジン</small></td><td class="ml">30<span>ml</span></td><td class="k">45<span>ml</span></td></tr>
+    <tr><td class="n">焼酎<small>mugy／emo／glow EP08／踊る一日</small></td><td class="ml">60<span>ml</span></td><td class="k">90<span>ml</span></td></tr>
+    <tr><td class="n">お茶割り<small>二階堂</small></td><td class="ml">60<span>ml</span></td><td class="k">90<span>ml</span></td></tr>
+    <tr><td class="n">あらごし梅酒</td><td class="ml">60<span>ml</span></td><td class="k x">なし</td></tr>
+    <tr><td class="n">鬼おろし</td><td class="ml">45<span>ml</span></td><td class="k x">なし</td></tr>
+    <tr><td class="n">幸せ果実<small>シロップ（チューハイ・ノンアル共通）</small></td><td class="ml">60<span>ml</span></td><td class="k x">なし</td></tr>
   </tbody>
 </table>
-</section>
-
-<div class="bottom">
-  <section>
-    <h2>ハイボール・ソーダ割りの作り方</h2>
-    <ol>
-      <li>氷を縁まで入れ、マドラーで混ぜてグラスを冷やす。溶けた水は捨てる</li>
-      <li>お酒をメジャーで計って入れ、13回ほど混ぜて冷やす</li>
-      <li>減った分の氷を縁まで足す</li>
-      <li>ソーダを氷に当てないように、縁の1cm下まで静かに注ぐ</li>
-      <li>マドラーで縦に1回持ち上げて完成（ぐるぐる混ぜない）</li>
-    </ol>
-  </section>
-  <section>
-    <h2>注意すること</h2>
-    <ul class="warn">
-      <li>焼酎・梅酒は、飲み方を必ず聞く</li>
-      <li>ノンアルは注文票で二度確認してから作る</li>
-      <li>濃いめは、注文票とレジに「濃いめ＋200円」を必ず入れる。チューハイ・梅酒・ワイン・日本酒は濃いめにできない</li>
-      <li>レモンなどの添え物はなし</li>
-      <li>幸せ果実・鬼おろし・梅酒は、開けたら冷蔵庫へ</li>
-      <li>出すときはコースターを敷いて、商品名を言う</li>
-    </ul>
-  </section>
-</div>
-
 <footer>粋に、遊ぶ。</footer>
 </div></div>
 </body>
