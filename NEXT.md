@@ -178,3 +178,4 @@
 - 12/14 23_1220_日本酒 をあたるさん加工の写真（d1208/9480_sake_4_edit.jpg）で作り直し、Drive 1ypBlA7qYrOD19Ic2-kPyKUeD5CdzNFbs
 - 12/14 12/21 20:00 リール＝店主動画#3「暑いすか？…負けへんで」（あたるさん字幕入り18秒、手を加えない）。reels/reel37_tencho3_atsui.mp4（元）／reel37_tencho3_s.mp4（HEVC HLGで軽量化のみ）、Drive 1kFIzv1SqPQQ0NhQQBixeMPhMiQIEnDLS、TikTok 467154256（文章更新後のid） / uuid 8176192233562064026。インスタはあたるさんの元ファイルで。キャプションに「焼き場は灼熱。それでも、お客様の悦びのために今日も焼きます。」を追加（あたるさん）
 - 12/14 reel37 にテロップ「お客様の悦びのために／自分に負けません！」（13.8秒〜最後、上部、HLGのまま重ねる、文字色#c4c4c4）を追加（あたるさん指示）→ reel37_tencho3_tel.mp4、Drive 1IhXjVKauXIjf298BMHjzI1KhGPTnjozQ（旧 1kFIzv1… はゴミ箱）、TikTok id 467174235。インスタもこの版
+- 12/14 TikTok表紙（videoCoverMilliseconds）を指定: 12/20 #2＝5.4秒「どんな店にしたいですか？」（id 467180551 / uuid 8115326587891698928）、12/21 #3＝14.5秒 上テロップ入り笑顔（id 467180604）。ビジネスアカウントでないと無視されるので投稿後に確認。12/20 動画（reel36）は最後の約3.5秒が黒・無音→カットするか、あたるさんに確認中。未使用の店主動画: raw_tencho_ryourireki13.mp4（料理歴13年）、raw_tencho_sumi_yakidai.mp4（炭で焼き台）→ #4/#5 案（12/23〜）、返事待ち。インスタの表紙は投稿時にアプリで同じコマを選ぶ
