@@ -193,3 +193,4 @@
 - 12/21 店主動画にも最後に予約画面（3.2秒、HLGのまま重ねる: scratchpad hlg_end.sh、zscale npl=203）を付ける（あたるさん）。差し替え済み: 12/21 #4（end「灼熱の一本を、カウンターで。」Drive 1G_39TeVq7DQzNzbrvEglv2wP_ifiVenx、TikTok 478176114）／12/24 #5（9.4秒〜上テロップ「未年35歳／料理一筋の人生」＋end「13年の一本を、カウンターで。」Drive 1JJaznEtQZgruQfIcKEsGk-A51THqnWyQ、TikTok 478179854）／12/25 #6（end「12/25（金）、炭火の前で。」Drive 15wpaAZoSbc6L883m7x2_9Hw7_x-D0bVu、TikTok 478177290）。旧Drive（reel37テロップ入り・reel38_1223・reel39_1224）はゴミ箱。今後の店主動画も最後に予約画面を付ける
 - 12/21 #6 に上テロップ「営業前から／戦いは始まってる。」（10.3秒〜）、予約画面の見出しは日付なし「炭火の前で、お待ちしています。」（あたるさん：予約画面に日付は入れない）。Drive 1UAk7wZ3SXE3l2_ef7W5w0QCLQ5T4iX6-（旧 15wpaAZo… はゴミ箱）、TikTok 478250852
 - 12/21 12/25 18:00 フィード＝28_1225_豚タン.jpg（豚タン 塩レモン、あたるさんの新しい写真 d1208/buta_tan_shio_lemon.jpg、クリーム×金）。次の表紙29＝赤×金。未投稿の串: 柿マスカルポーネ、名前未確認の写真（おろし串 c03/9798、タレ串 c07、ピーマン串 c08、白い串 9808）
+- 12/21 28_1225_豚タン をアップ版（zoom 180%, pos 52% 62%）に作り直し、Drive 1iiRo1syZA-7Uyw0v1xQDntCV5WplbOE-（旧 1mpmP7Vb… はゴミ箱）
