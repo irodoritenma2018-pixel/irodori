@@ -42,16 +42,18 @@ body{width:1080px;height:1920px;background:#f4e4c4 url("${seigaiha}");color:#1b1
 .b .t2 span{font-size:64px;margin-left:6px}
 .b .n{font:700 24px 'Noto Sans JP';color:#f6dc9c;margin-top:10px;letter-spacing:.06em}
 .or{position:absolute;top:994px;left:50%;transform:translateX(-50%);width:84px;height:84px;border-radius:50%;background:#1b1a19;color:#f6dc9c;font:600 italic 36px 'Playfair Display',serif;display:flex;align-items:center;justify-content:center;z-index:3;box-shadow:0 0 0 5px #f4e4c4}
-.cond{top:1450px;left:110px;right:110px;border-top:3px solid #b8923c;border-bottom:3px solid #b8923c;padding:18px 0}
+.cond{top:1440px;left:110px;right:110px;border-top:3px solid #b8923c;border-bottom:3px solid #b8923c;padding:12px 0}
 .cond .big{font:900 40px 'Noto Serif JP',serif;color:#c8202a;letter-spacing:.08em}
 .cond .big i{font-style:normal;display:inline-block;background:#c8202a;color:#fff;border-radius:8px;padding:0 14px;margin-right:12px}
-.cond p{font:700 25px/1.7 'Noto Sans JP';margin-top:8px}
-.rsv{top:1600px;font:700 26px 'Noto Sans JP'}
-.rsv b{display:block;font:900 52px 'Noto Sans JP';letter-spacing:.04em;margin-top:4px}
+.cond p{font:700 25px/1.5 'Noto Sans JP';margin-top:8px}
+.rsv{top:1578px;font:700 25px 'Noto Sans JP'}
+.rsv b{display:block;font:900 50px/1.15 'Noto Sans JP';letter-spacing:.04em;margin-top:2px}
+.rsv p{font:700 23px/1.5 'Noto Sans JP';margin-top:8px;color:#3a2a1a}
+.rsv em{font-style:normal;color:#c8202a}
 </style></head><body>
 <div class="kohaku" style="top:0"></div><div class="kohaku" style="bottom:0"></div><div class="f1"></div><div class="f2"></div>
 ${sasa(80, 90, 170, -20)}${sasa(830, 90, 170, 20)}${ume('#c8202a', 46, 120, 300, 10)}${ume('#d9a640', 30, 170, 345, 30)}${ume('#c8202a', 46, 914, 300, -10)}${ume('#d9a640', 30, 880, 350, 20)}
-${kado(56, 1640, 230, false)}${kado(858, 1640, 230, true)}
+${kado(50, 1660, 210, false)}${kado(878, 1660, 210, true)}
 <div class="c brand">BIRDIE HOUSE<small>OSAKA YAKITORI DINING</small></div>
 <div class="c ttlw"><span class="ttl">新年会</span></div>
 <div class="c sub">のご予約に</div>
@@ -60,7 +62,7 @@ ${kado(56, 1640, 230, false)}${kado(858, 1640, 230, true)}
 <div class="or">or</div>
 <div class="card b"><div class="lab">特典 B</div><div class="t">飲み放題</div><div class="t2">2,000<span>円</span></div><div class="n">120分 ／ お任せセット（4,400円）にプラス</div></div>
 <div class="c cond"><div class="big"><i>日〜水</i>限定　1/4〜1/31</div><p>4名様以上・要予約 ／ A・Bの併用不可 ／ ※一部対象外</p></div>
-<div class="c rsv">ご予約時に「クーポン利用」とお伝えください<b>070-8499-7077</b></div>
+<div class="c rsv">ご予約はお電話・Instagram DM・TableCheckで<b>070-8499-7077</b><p>お電話・DMでは「特典A」「特典B」とお伝えください<br><em>TableCheck</em>の場合は、ご要望欄に<br>「特典A」または「特典B」とご記入のうえご予約ください</p></div>
 </body></html>`;
 (async () => {
   const b = await chromium.launch();
