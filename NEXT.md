@@ -211,4 +211,4 @@
 - 12/25 reel43 は答えなし版に変更、Q写真をあたるさんの新写真3枚（photos/orig/d1225/quiz1〜3、手持ち串）に差し替え。答えは未確認
 - 12/25 これからリールは全部、動画内の一コマ＋大きい題名のカバーを頭に0.1秒入れる（あたるさん）。scratchpad w3/cv.js（カバー画像）・w3/addcover.sh（頭に付ける、既定0.1秒）。reel43_bui_quiz_cover_nomusic.mp4／reel43_cover.jpg（題「この部位、わかる？」上に「焼鳥クイズ」）
 - 12/25 表紙0.1秒入り版: 25 reel39_tencho6_sumi_cover.mp4（「それ何やってるんですか？」下配置）／26 reel41_youkoso_cover_nomusic.mp4／27 reel42_kyujin_cover.mp4（「オープニングメンバー募集！」）。表紙画像 reels/cover_1225〜1227.jpg。店主HLGは scratchpad hlg_cover.sh、cv.js に bottom 配置を追加（顔に文字がかからないように）
-- 12/25 12/29 20:00 リール＝reel44_nenmatsu_cover_nomusic.mp4（年末年始: 年内12/30まで、12/31・1/1休み、1/2・3は17:00〜23:00特別営業、1/4から通常。素材 pre1202 9611/9593/9609/9580、表紙 reel44_cover.jpg）
+- 12/25 12/29 20:00 リール＝reel44_nenmatsu_cover_nomusic.mp4（年末年始: 年内12/30まで、12/31・1/1休み、1/2・3は居酒屋営業17:00〜23:00、1/4から通常。素材 pre1202 9611/9593/9609/9580、表紙 reel44_cover.jpg）
