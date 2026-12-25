@@ -1,4 +1,4 @@
-// 1月営業カレンダーにオーナー出勤日の顔写真を重ねる（元画像の「最終入店 21:30」は消した版 base_edit を使う）
+// 1月営業カレンダーにオーナー出勤日の顔写真を重ねる（元画像の「最終入店 21:30」を消し、1/17のマスをピンクにした版 base_edit を使う。1/17は臨時休業）
 const { chromium } = require('playwright');
 const fs = require('fs');
 const D = '/home/user/irodori/clients/birdie-house/assets/calendar';
@@ -28,6 +28,7 @@ const html = `<html><head><style>
 <div class="cov" style="left:933px;top:575px;width:133px;height:20px;background:linear-gradient(90deg,#f1c982,#fbecc8 50%,#f1c982);color:#9a1102;font-size:14px">あたるワンオペ営業</div>
 <div class="cov" style="left:58px;top:673px;width:138px;height:23px;background:linear-gradient(90deg,#f1c982,#fbecc8 50%,#f1c982);color:#9a1102;font-size:14px">あたるワンオペ営業</div>
 <div class="cov" style="left:250px;top:1112px;width:352px;height:49px;background:#7f0203;box-shadow:0 0 6px 4px #7f0203;color:#f8e2b8;font-size:38px;padding-top:2px">あたるワンオペ営業</div>
+<div class="cov" style="left:118px;top:842px;font-size:44px;color:#b8160e;line-height:1">休</div>
 <img class="face" src="${face}" style="left:1022px;top:519px;width:42px;height:42px">
 <img class="face" src="${face}" style="left:152px;top:628px;width:42px;height:42px"><div class="leg"><img class="face" src="${face}">… オーナー出勤日</div></body></html>`;
 (async () => {
