@@ -35,12 +35,13 @@ body{width:1080px;height:1920px;background:#f4e4c4 url("${seigaiha}");color:#1b1
 .lab{position:absolute;top:-26px;left:50%;transform:translateX(-50%);font:900 30px 'Noto Serif JP',serif;letter-spacing:.2em;padding:6px 28px 6px 34px;border-radius:30px}
 .a .lab{background:#b8923c;color:#fff}
 .b .lab{top:-24px;background:#f6dc9c;color:#a8141b;border:3px solid #b8923c}
-.a .t{padding-top:40px;font:900 44px 'Noto Serif JP',serif;letter-spacing:.06em}
-.a .t2{font:900 80px/1.25 'Noto Serif JP',serif;color:#c8202a;letter-spacing:.08em}
+.a .t{padding-top:28px;font:900 34px 'Noto Serif JP',serif;letter-spacing:.06em}
+.a .t2{font:900 70px/1.15 'Noto Serif JP',serif;color:#c8202a;letter-spacing:.08em}
 .b .t{padding-top:38px;font:900 64px 'Noto Serif JP',serif;letter-spacing:.12em}
 .b .t2{font:900 122px/1 'Noto Serif JP',serif;color:#fff6dc;text-shadow:4px 4px 0 #7a0f14;letter-spacing:-.01em}
 .b .t2 span{font-size:64px;margin-left:6px}
 .b .n{font:700 24px 'Noto Sans JP';color:#f6dc9c;margin-top:10px;letter-spacing:.06em}
+.a .n2{font:700 24px 'Noto Sans JP';color:#6b4a2a;margin-top:4px;letter-spacing:.04em}
 .or{position:absolute;top:994px;left:50%;transform:translateX(-50%);width:84px;height:84px;border-radius:50%;background:#1b1a19;color:#f6dc9c;font:600 italic 36px 'Playfair Display',serif;display:flex;align-items:center;justify-content:center;z-index:3;box-shadow:0 0 0 5px #f4e4c4}
 .cond{top:1440px;left:110px;right:110px;border-top:3px solid #b8923c;border-bottom:3px solid #b8923c;padding:12px 0}
 .cond .big{font:900 40px 'Noto Serif JP',serif;color:#c8202a;letter-spacing:.08em}
@@ -58,7 +59,7 @@ ${kado(50, 1660, 210, false)}${kado(878, 1660, 210, true)}
 <div class="c ttlw"><span class="ttl">新年会</span></div>
 <div class="c sub">のご予約に</div>
 <div class="c rib"><b>4</b>名様以上で選べる、2つの特典</div>
-<div class="card a"><div class="lab">特典 A</div><div class="t">乾杯の</div><div class="t2">1杯目サービス</div></div>
+<div class="card a"><div class="lab">特典 A</div><div class="t">乾杯の</div><div class="t2">1杯目サービス</div><div class="n2">780円以下のドリンク（ボトル不可）</div></div>
 <div class="or">or</div>
 <div class="card b"><div class="lab">特典 B</div><div class="t">飲み放題</div><div class="t2">2,500<span>円</span></div><div class="n">120分 ／ お任せセット（4,400円）にプラス</div></div>
 <div class="c cond"><div class="big"><i>日〜水</i>限定　1/4〜1/31</div><p>4名様以上・要予約 ／ A・Bの併用不可 ／ ※一部対象外</p></div>
