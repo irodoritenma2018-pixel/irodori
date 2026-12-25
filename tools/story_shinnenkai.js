@@ -1,4 +1,4 @@
-// 1月 新年会クーポン（A 1杯目サービス／B 飲み放題2,000円）のストーリーズ 1080x1920
+// 1月 新年会クーポン（A 1杯目サービス／B 飲み放題2,500円）のストーリーズ 1080x1920
 const { chromium } = require('playwright');
 const out = '/home/user/irodori/clients/birdie-house/assets/story/story_shinnenkai_2027-01.png';
 const P = [0, 72, 144, 216, 288], rad = d => d * Math.PI / 180;
@@ -60,7 +60,7 @@ ${kado(50, 1660, 210, false)}${kado(878, 1660, 210, true)}
 <div class="c rib"><b>4</b>名様以上で選べる、2つの特典</div>
 <div class="card a"><div class="lab">特典 A</div><div class="t">乾杯の</div><div class="t2">1杯目サービス</div></div>
 <div class="or">or</div>
-<div class="card b"><div class="lab">特典 B</div><div class="t">飲み放題</div><div class="t2">2,000<span>円</span></div><div class="n">120分 ／ お任せセット（4,400円）にプラス</div></div>
+<div class="card b"><div class="lab">特典 B</div><div class="t">飲み放題</div><div class="t2">2,500<span>円</span></div><div class="n">120分 ／ お任せセット（4,400円）にプラス</div></div>
 <div class="c cond"><div class="big"><i>日〜水</i>限定　1/4〜1/31</div><p>4名様以上・要予約 ／ A・Bの併用不可 ／ ※一部対象外</p></div>
 <div class="c rsv">ご予約はお電話・Instagram DM・TableCheckで<b>070-8499-7077</b><p>お電話・DMでは「特典A」「特典B」とお伝えください<br><em>TableCheck</em>の場合は、ご要望欄に<br>「特典A」または「特典B」とご記入のうえご予約ください</p></div>
 </body></html>`;
