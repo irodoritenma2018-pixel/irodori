@@ -1,0 +1,4 @@
+#!/bin/bash
+# usage: hlg_end.sh in_hlg.mp4 end.png out.mp4 [enddur=3.2]  (店主HLG動画: そのまま＋SDR予約画面をHLG化して最後に)
+IN=$1; E=$2; OUT=$3; T=${4:-3.2}
+ffmpeg -nostdin -v error -y -i "$IN" -loop 1 -t $T -framerate 30 -i "$E" -f lavfi -t $T -i anullsrc=r=48000:cl=stereo -filter_complex "[0:v]fps=30,format=yuv420p10le,setsar=1[v0];[0:a]aresample=48000,aformat=channel_layouts=stereo[a0];[1:v]scale=1080:1920,format=gbrpf32le,zscale=tin=iec61966-2-1:pin=bt709:min=gbr:rin=full:t=arib-std-b67:p=bt2020:m=bt2020nc:r=limited:npl=203,format=yuv420p10le,setsar=1,fade=t=in:d=0.3[e];[v0][a0][e][2:a]concat=n=2:v=1:a=1[v][a]" -map "[v]" -map "[a]" -c:v libx265 -b:v 2400k -pix_fmt yuv420p10le -tag:v hvc1 -x265-params "log-level=error:colorprim=bt2020:transfer=arib-std-b67:colormatrix=bt2020nc" -color_primaries bt2020 -color_trc arib-std-b67 -colorspace bt2020nc -c:a aac -b:a 160k -movflags +faststart "$OUT"
