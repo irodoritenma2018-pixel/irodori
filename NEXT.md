@@ -212,3 +212,6 @@
 - 12/25 これからリールは全部、動画内の一コマ＋大きい題名のカバーを頭に0.1秒入れる（あたるさん）。scratchpad w3/cv.js（カバー画像）・w3/addcover.sh（頭に付ける、既定0.1秒）。reel43_bui_quiz_cover_nomusic.mp4／reel43_cover.jpg（題「この部位、わかる？」上に「焼鳥クイズ」）
 - 12/25 表紙0.1秒入り版: 25 reel39_tencho6_sumi_cover.mp4（「それ何やってるんですか？」下配置）／26 reel41_youkoso_cover_nomusic.mp4／27 reel42_kyujin_cover.mp4（「オープニングメンバー募集！」）。表紙画像 reels/cover_1225〜1227.jpg。店主HLGは scratchpad hlg_cover.sh、cv.js に bottom 配置を追加（顔に文字がかからないように）
 - 12/25 12/29 20:00 リール＝reel44_nenmatsu_cover_nomusic.mp4（年末年始: 年内12/30まで、12/31・1/1休み、1/2・3は居酒屋営業17:00〜23:00、1/4から通常。素材 pre1202 9611/9593/9609/9580、表紙 reel44_cover.jpg）
+- 12/26 作業環境が入れ替わり assets/（gitignore）と scratchpad が消えた。編集ツールを tools/reel/ に作り直してコミット（tt.js・cv.js・lib.sh・asm.sh・addcover.sh・hlg_cover.sh・logo_full.png＝reel30の予約画面から切り出し）。素材はドライブから取る（03_撮影素材 配下: 12/21 料理動画 手羽先/もも/ハラミ/トンタン/つくねピーマン/京鴨/むねタタキ/生レバー/柿/里芋/セセリ/サツマイモ、12/23 店内写真 01〜11、IMG_24xx 写真）。download_file_content はファイルに保存される
+- 12/26 12/30 18:00 フィード＝33_1230_手羽先.jpg（ドライブ「手羽先4.mp4」0.8秒のコマ、黄×赤、items tools/reel/items_33.json）。次の表紙34＝赤×白
+- 12/26 12/30 リール＝reel45_last_cover_nomusic.mp4（もも→ハラミ→トンタン→つくねピーマン、「2026年、最後の営業。」…予約画面「今年最後の一本を、カウンターで。」、表紙「今年最後の営業、今夜です。」）。20時は遅いのでこの日だけ早めに投稿（あたるさん）

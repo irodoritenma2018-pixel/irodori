@@ -1,0 +1,4 @@
+#!/bin/bash
+# usage: hlg_cover.sh cover.png in_hlg.mp4 out.mp4 [dur=0.1]  (店主HLG動画用: SDRカバーをHLGに変換して頭に)
+C=$1; IN=$2; OUT=$3; T=${4:-0.1}
+ffmpeg -nostdin -v error -y -loop 1 -t $T -framerate 30 -i "$C" -f lavfi -t $T -i anullsrc=r=48000:cl=stereo -i "$IN" -filter_complex "[0:v]format=gbrpf32le,zscale=tin=iec61966-2-1:pin=bt709:min=gbr:rin=full:t=arib-std-b67:p=bt2020:m=bt2020nc:r=limited:npl=203,format=yuv420p10le,setsar=1[c];[2:v]fps=30,format=yuv420p10le,setsar=1[v2];[2:a]aresample=48000,aformat=channel_layouts=stereo[a2];[1:a]aformat=channel_layouts=stereo[a1];[c][a1][v2][a2]concat=n=2:v=1:a=1[v][a]" -map "[v]" -map "[a]" -c:v libx265 -b:v 2400k -pix_fmt yuv420p10le -tag:v hvc1 -x265-params "log-level=error:colorprim=bt2020:transfer=arib-std-b67:colormatrix=bt2020nc" -color_primaries bt2020 -color_trc arib-std-b67 -colorspace bt2020nc -c:a aac -b:a 160k -movflags +faststart "$OUT"
