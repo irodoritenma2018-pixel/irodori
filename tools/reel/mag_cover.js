@@ -13,12 +13,12 @@ await p.setContent(`<html><head><style>
 .mast{position:absolute;top:44px;left:0;right:0;text-align:center;font:500 300px/0.86 'Bodoni Moda',serif;font-variation-settings:'opsz' 96;color:${c.mc};letter-spacing:-.035em}
 .house{position:absolute;top:302px;left:0;right:0;text-align:center;font:700 30px 'Bodoni Moda',serif;letter-spacing:.9em;padding-left:.9em;color:${c.mc}}
 .cl{position:absolute;text-shadow:0 2px 10px rgba(0,0,0,.8)}
-.cl .k{display:inline-block;background:${c.mc};color:#fff;font:700 20px 'Bodoni Moda',serif;letter-spacing:.18em;padding:3px 12px;margin-bottom:8px;text-shadow:none}
+.cl .k{display:inline-block;background:${c.kc||c.mc};color:${c.kt||'#fff'};font:700 20px 'Bodoni Moda',serif;letter-spacing:.18em;padding:3px 12px;margin-bottom:8px;text-shadow:none}
 .cl .t{font:900 38px/1.2 'Noto Sans JP'}.cl .s{font:700 22px/1.45 'Noto Sans JP';color:#f1d8a6}
-.L{left:44px;top:390px;width:330px}.L>div{margin-bottom:34px}
-.R{right:44px;top:390px;text-align:right;width:300px}.R>div{margin-bottom:34px}
-.big{position:absolute;left:44px;right:44px;bottom:150px;font:800 136px/1 'Shippori Mincho B1',serif;text-shadow:0 4px 22px rgba(0,0,0,.7);white-space:nowrap}
-.en{position:absolute;left:50px;bottom:300px;font:italic 500 54px 'Bodoni Moda',serif;color:#f1d8a6;text-shadow:0 2px 10px #000}
+.L{left:44px;top:390px;width:${c.lw||330}px}.L>div{margin-bottom:34px}
+.R{right:44px;top:390px;text-align:right;width:${c.rw||300}px}.R>div{margin-bottom:34px}
+.big{position:absolute;left:44px;right:44px;bottom:150px;font:800 ${c.bs||136}px/1.08 'Shippori Mincho B1',serif;text-shadow:0 4px 22px rgba(0,0,0,.7);white-space:nowrap}
+.en{position:absolute;left:50px;bottom:${c.eb||300}px;font:italic 500 54px 'Bodoni Moda',serif;color:#f1d8a6;text-shadow:0 2px 10px #000}
 .foot{position:absolute;left:48px;bottom:56px;font:700 34px 'Noto Sans JP';text-shadow:0 2px 10px #000}
 .bc{position:absolute;right:44px;bottom:44px;background:#fff;padding:10px 12px 6px;color:#111;text-align:center}
 .bc .b{display:flex;gap:2px;height:70px;align-items:stretch}.bc i{background:#111;display:block}
