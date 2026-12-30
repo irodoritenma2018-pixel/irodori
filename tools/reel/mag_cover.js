@@ -28,6 +28,6 @@ await p.setContent(`<html><head><style>
 <div class="mast">BIRDIE</div><div class="house">HOUSE</div>
 <div class="cl L">${c.left}</div><div class="cl R">${c.right}</div>
 <div class="en">${c.en}</div><div class="big">${c.big}</div><div class="foot">${c.foot}</div>
-<div class="bc"><div class="b">${bars}</div><small>${c.code}</small></div>
+${c.barcode?`<div class="bc"><div class="b">${bars}</div><small>${c.code}</small></div>`:""}
 </body></html>`,{waitUntil:'networkidle'});
 await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:out,type:'jpeg',quality:92});await b.close();})();
