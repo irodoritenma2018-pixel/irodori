@@ -19,7 +19,7 @@ ${svg(str+`<path d="M0 36Q91 29 182 36V62Q91 55 0 62Z" fill="${R}"/><path d="M0 
 +`<g transform="rotate(-3 33 48)"><path d="M12 35H54L58 39V57L54 61H12L8 57V39Z" fill="${K}" stroke="#f0cf86" stroke-width="1"/></g>`
 +plate(24,124,134,17,3,C,R,.8)+plate(25.3,125.3,131.4,14.4,2.6,'none',R,.3)
 +rows.map((_,i)=>plate(9,T+i*H,164,H-1,2,'#fffaf0',R,.5)+`<path d="M11 ${T+i*H}H41V${T+i*H+H-1}H11A2 2 0 0 0 9 ${T+i*H+H-3}V${T+i*H+2}A2 2 0 0 0 11 ${T+i*H}Z" fill="${R}"/>`+(i<3?`<path d="M153 ${T+i*H+2}v${H-5}" stroke="${R}" stroke-width=".35"/>`:'')).join('')
-+plate(9,235,164,12.5,2.4,R,R)+plate(10.1,236.1,161.8,10.3,2,'none','#f0cf86',.35)
++plate(9,236,164,12.5,2.4,R,R)+plate(10.1,237.1,161.8,10.3,2,'none','#f0cf86',.35)
 +`<g stroke="${G}" stroke-width=".5"><path d="M20 145.200h27M20 146.500h27M135 145.200h27M135 146.500h27"/></g>`)}
 <img src="${img('sw_l')}" style="left:14mm;top:10mm;width:27mm"><img src="${img('sw_r')}" style="left:141mm;top:11mm;width:27mm">
 <img src="${img('logo')}" style="left:77.5mm;top:6mm;width:27mm">
@@ -30,9 +30,9 @@ ${svg(str+`<path d="M0 36Q91 29 182 36V62Q91 55 0 62Z" fill="${R}"/><path d="M0 
 <div class="a c" style="top:142.2mm;font-size:5.2mm;line-height:7mm">3日間だけ　17:00〜23:30</div>
 <div class="a c" style="top:149.300mm;font-size:6.100mm;line-height:7.400mm">ご来店の皆さま<span class=r>1人1枚</span>引いて、<br>組で<span class=r>一番いい運勢</span>の特典をプレゼント</div>
 ${rows.map((r,i)=>`<div class=a style="left:9mm;width:32mm;text-align:center;top:${T+i*H}mm;line-height:${H-1.2}mm;font-size:7.4mm;color:${C}">${r[0]}</div><div class=a style="left:45mm;top:${T+i*H}mm;line-height:${H-1.2}mm;font-size:5.25mm;white-space:nowrap">${r[1]}</div><div class=a style="left:153mm;width:19mm;text-align:center;top:${T+i*H}mm;line-height:${H-1.2}mm;font-size:6mm;color:#94701c">${r[2]}</div>`).join('')}
-<div class="a c" style="top:213.4mm;font-size:6.3mm;line-height:8.4mm">ハズレなし！吉でも<span class=r>組全員に1杯無料</span><span style="font-size:4.6mm">（全60枚）</span></div>
-<div class="a c g" style="top:222.6mm;font-size:3.35mm;line-height:5mm">※1杯無料は2杯目のご注文が条件です（780円以下のドリンク・ボトル不可）<br>※大吉のドリンク代無料はボトルを除きます　※数に限りがあります</div>
-<div class="a c g" style="top:235mm;font-size:5.2mm;line-height:12.3mm;color:${C}">ご予約：お電話 <b style="font-weight:900;font-size:6mm">070-8499-7077</b>・Instagram DM・TableCheck</div>`;
+<div class="a c" style="top:212.3mm;font-size:6.3mm;line-height:8.4mm">ハズレなし！吉でも<span class=r>組全員に1杯無料</span><span style="font-size:4.6mm">（全60枚）</span></div>
+<div class="a c g" style="top:220.5mm;font-size:3.35mm;line-height:4.3mm">※1杯無料は2杯目のご注文が条件です（780円以下のドリンク・ボトル不可）<br>※大吉のドリンク代無料はボトルを除きます　※数に限りがあります<br>※新年会特典との併用不可（中吉以上が出た場合は、おみくじの特典を優先）</div>
+<div class="a c g" style="top:236mm;font-size:5.2mm;line-height:12.3mm;color:${C}">ご予約：お電話 <b style="font-weight:900;font-size:6mm">070-8499-7077</b>・Instagram DM・TableCheck</div>`;
 
 const D='#9c1420';
 const shinnen=base+`<style>.r{color:${D}}.sk{transform:skewX(-9deg)}.card{position:absolute;text-align:center;white-space:nowrap}</style>
@@ -43,8 +43,8 @@ ${svg(`<rect x="5" y="5" width="172" height="247" rx="6" fill="none" stroke="${D
 <rect x="92" y="118" width="78" height="58" rx="4" fill="${D}"/><rect x="93.300" y="119.300" width="75.400" height="55.400" rx="3" fill="none" stroke="${C}" stroke-width=".45"/>
 <rect x="30" y="113" width="34" height="10" rx="5" fill="${G}"/><rect x="114" y="113" width="34" height="10" rx="5" fill="${G}" stroke="${C}" stroke-width=".6"/>
 <circle cx="87" cy="147" r="7" fill="${K}" stroke="${C}" stroke-width="1"/>
-<rect x="24" y="181.500" width="58" height="14" rx="2.500" fill="${D}"/>
-<path d="M14 206.500H168" stroke="${G}" stroke-width=".4"/>`)}
+<rect x="24" y="179.300" width="58" height="14" rx="2.500" fill="${D}"/>
+<path d="M14 207H168" stroke="${G}" stroke-width=".4"/>`)}
 <img src="${img('sign')}" style="left:8.200mm;top:11mm;width:41mm"><img src="${img('star')}" style="left:146mm;top:13mm;width:20mm">
 <img src="${img('birds')}" style="left:127mm;top:63.500mm;width:45mm">
 <img src="${img('logo')}" style="left:76mm;top:8.5mm;width:30mm">
@@ -61,9 +61,9 @@ ${svg(`<rect x="5" y="5" width="172" height="247" rx="6" fill="none" stroke="${D
 <div class=card style="left:92mm;width:78mm;top:125mm;font-size:11mm;line-height:14mm;color:${C}">飲み放題</div>
 <div class=card style="left:92mm;width:78mm;top:138mm;font-size:21.500mm;line-height:25mm;letter-spacing:-.6mm;color:${C}">2,500<span style="font-size:11mm">円</span></div>
 <div class="card g" style="left:92mm;width:78mm;top:164mm;font-size:3.500mm;line-height:6mm;color:${C}">120分 ／ お任せセット（4,400円）にプラス</div>
-<div class=card style="left:24mm;width:58mm;top:181.500mm;font-size:9mm;line-height:13.500mm;color:${C}">日〜水 限定</div>
-<div class="card r" style="left:86mm;width:76mm;top:181mm;font-size:13mm;line-height:14mm">1/4〜1/31</div>
-<div class="a c g" style="top:197.500mm;font-size:4.300mm;line-height:7mm">4名様以上・要予約 ／ A・Bの併用不可 ／ ※一部対象外</div>
+<div class=card style="left:24mm;width:58mm;top:179.300mm;font-size:9mm;line-height:13.500mm;color:${C}">日〜水 限定</div>
+<div class="card r" style="left:86mm;width:76mm;top:178.800mm;font-size:13mm;line-height:14mm">1/4〜1/31</div>
+<div class="a c g" style="top:194.700mm;font-size:4.100mm;line-height:5.300mm">4名様以上・要予約 ／ A・Bの併用不可 ／ ※一部対象外<br><span style="font-size:3.500mm">※1/4〜6のおみくじとの併用不可（中吉以上が出た場合は、おみくじの特典を優先）</span></div>
 <div class="a c" style="top:208.500mm;font-size:5mm;line-height:7mm">ご予約はお電話・Instagram DM・TableCheckで</div>
 <div class="a c sk" style="top:214.500mm;font-size:14.500mm;line-height:16mm">070-8499-7077</div>
 <div class="a c g" style="top:231mm;font-size:3.700mm;line-height:5.300mm">お電話・DMでは「特典A」「特典B」とお伝えください<br><span class=r>TableCheck</span>の場合は、ご要望欄に<br>「特典A」または「特典B」とご記入のうえご予約ください</div>
