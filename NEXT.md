@@ -223,3 +223,5 @@
 - 12/30 リール reel47_utsuwa_cover.mp4（店主に聞いてみた #7 器＝丹波焼の作家さんオリジナル。店主HLGそのまま＋16.4〜19.0秒に器の写真 d1230/utsuwa.jpg を差し込み、テロップ「うちの/オリジナル/もらいました。/へー。」を写真の上に再現、予約画面「器も、楽しみのひとつ。」、表紙＝器の写真「店主に聞いてみた #7／うちのお皿、実は…」）。1/2リール候補、あたるさん確認待ち
 - 12/30 リール reel48_orderstop_cover.mp4（店主に聞いてみた #8 オーダーストップ制。店主HLGそのまま、7.2〜12.2秒に串をお皿に置く動画 IMG_8682/8707/8765 を約1.7秒ずつ差し込み、テロップ再現 tools/reel/tel_orderstop.js、予約画面「お腹いっぱいで、ストップ。」、表紙＝キョウスケさん17.2秒のコマ）。1/4リール予定
 - 12/30 当日 reel45_last_cover_nomusic_aki.mp4（予約画面の予約ボタン上に「本日 お席わずかに空きあり！」の赤枠を追加、TikTok用）
+- 1/1 1/4リール案「BIRDIE HOUSEができるまで」物語風・AIナレーション（女性）。まだ作らない（構成決め中）。冒頭ナレーション＝A「2026年、冬。天六の路地で、ひとつの物語が始まりました。」。1つ目の場面は焼き台の炭の準備（焼き台づくりではない）。アルバイトの顔出しOK。
+- VOICEVOX 0.17.3: wheel/voicevox_onnxruntime-1.23.2 は github.com/.../releases/download/ 直URLで取れる、vvm は git clone --filter=blob:none https://github.com/VOICEVOX/voicevox_vvm → git cat-file blob HEAD:vvms/1.vvm（1=冥鳴ひまりID14、2=九州そらID16）、辞書 r9y9/open_jtalk v1.11.1。tools/reel/vv_say.py。クレジット「VOICEVOX:声の名前」必須。読み注意：朝引き→あさびき、鶏→とり
