@@ -225,3 +225,4 @@
 - 12/30 当日 reel45_last_cover_nomusic_aki.mp4（予約画面の予約ボタン上に「本日 お席わずかに空きあり！」の赤枠を追加、TikTok用）
 - 1/1 1/4リール案「BIRDIE HOUSEができるまで」物語風・AIナレーション（女性）。まだ作らない（構成決め中）。冒頭ナレーション＝A「2026年、冬。天六の路地で、ひとつの物語が始まりました。」。1つ目の場面は焼き台の炭の準備（焼き台づくりではない）。アルバイトの顔出しOK。
 - VOICEVOX 0.17.3: wheel/voicevox_onnxruntime-1.23.2 は github.com/.../releases/download/ 直URLで取れる、vvm は git clone --filter=blob:none https://github.com/VOICEVOX/voicevox_vvm → git cat-file blob HEAD:vvms/1.vvm（1=冥鳴ひまりID14、2=九州そらID16）、辞書 r9y9/open_jtalk v1.11.1。tools/reel/vv_say.py。クレジット「VOICEVOX:声の名前」必須。読み注意：朝引き→あさびき、鶏→とり
+- 1/1 リール reel49_dekirumade_cover.mp4（1/4予定、約29秒、ナレーション VOICEVOX:冥鳴ひまり、速度0.95。場面: 37A47305炭0-7秒(元テロップ帯をぼかし)/IMG_9553,9552仕込み/IMG_9579,9576アルバイトと準備/IMG_9620,9625焼き場/IMG_9626,9570お客さま/IMG_9650笑顔→予約画面「今年も、この場所で。」1/4（月）から通常営業。字幕は下部明朝 tools/reel/sub_dekirumade.js。表紙=9650の笑顔「BIRDIE HOUSEが、できるまで。」）。#8オーダーストップは1/5へ
